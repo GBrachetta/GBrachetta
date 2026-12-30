@@ -14,7 +14,7 @@ Usually at a keyboard. I've spent more than thirty years at the harpsichord and 
 - **[Menno van Delft](https://www.mennovandelft.com/)**: website for the harpsichordist and clavichordist, with audio previews and a recordings catalogue. Astro, Sanity.
 - **[Nina Przewoźniak](https://nina-przewozniak.com)**: website for the violinist. Next.js, Tailwind CSS.
 - **[Guillermo Brachetta](https://www.brachetta.com/)**: my life as a performer, with a recordings shop. Astro, Stripe.
-- **[Parfumier](https://parfumier.herokuapp.com/)**: a place to discover and review perfumes. Python, Flask, MongoDB. [Source](https://github.com/GBrachetta/Parfumier)
+- **[Parfumier](https://parfumier.gbrachetta.com/)**: a place to discover and review perfumes. Python, Flask, MongoDB. [Source](https://github.com/GBrachetta/Parfumier)
 
 ### Latest from the blog
 
