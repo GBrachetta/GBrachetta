@@ -16,6 +16,16 @@ Usually at a keyboard. I've spent more than thirty years at the harpsichord and 
 - **[Guillermo Brachetta](https://www.brachetta.com/)**: my life as a performer, with a recordings shop. Astro, Stripe.
 - **[Parfumier](https://parfumier.herokuapp.com/)**: a place to discover and review perfumes. Python, Flask, MongoDB. [Source](https://github.com/GBrachetta/Parfumier)
 
+### Latest from the blog
+
+<!-- BLOG:START -->
+
+- [From the Harpsichord to the Terminal: Living in Two Centuries at Once](https://blog.gbrachetta.com/posts/from-the-harpsichord-to-the-terminal/)
+- [Bach and the Limits of Computation](https://blog.gbrachetta.com/posts/bach-and-the-limits-of-computation/)
+- [Why I Built This Blog with Astro, Pages CMS, and Remark42](https://blog.gbrachetta.com/posts/why-i-built-this-blog-with-astro/)
+
+<!-- BLOG:END -->
+
 ### What I work with
 
 TypeScript · React · Next.js · Astro · Tailwind CSS · Python · Django
