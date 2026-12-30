@@ -32,6 +32,6 @@ TypeScript · React · Next.js · Astro · Tailwind CSS · Python · Django
 
 ### Elsewhere
 
-[Portfolio](https://www.gbrachetta.com/) · [Blog](https://blog.gbrachetta.com/) · [LinkedIn](https://www.linkedin.com/in/guillermo-brachetta/)
+[Portfolio](https://www.gbrachetta.com/) · [Blog](https://blog.gbrachetta.com/) · [Harpsichord](https://www.brachetta.com/) · [LinkedIn](https://www.linkedin.com/in/guillermo-brachetta/)
 
 <sub>The drawing at the top is a single note read in four clefs. In German note names, it spells B–A–C–H.</sub>
