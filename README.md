@@ -1,7 +1,7 @@
 <h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-    <img src="assets/header-light.svg" alt="Guillermo Brachetta, web developer and baroque harpsichordist" width="100%" />
+    <img src="assets/header-light.svg" alt="Guillermo Brachetta, web developer and harpsichordist, baroque beyond repair" width="100%" />
   </picture>
 </h1>
 
