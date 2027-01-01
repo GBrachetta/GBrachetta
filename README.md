@@ -10,7 +10,7 @@ Usually at a keyboard. I've spent more than thirty years at the harpsichord and 
 ### Selected work
 
 - **[Musical Dice](https://dice.gbrachetta.com/)**: shuffle twelve original minuets into one of 8,916,100,448,256 new ones. Next.js, TypeScript, Web Audio. [Source](https://github.com/GBrachetta/new-musical-dice)
-- **[Temperament Lab](https://tuning-and-temperament.vercel.app)**: hear historical keyboard temperaments and build your own. TypeScript, Web Audio. [Source](https://github.com/GBrachetta/tuning-and-temperament)
+- **[Temperament Lab](https://tuning-and-temperament.vercel.app)**: hear historical keyboard temperaments and build your own. TypeScript, Web Audio.
 - **[Menno van Delft](https://www.mennovandelft.com/)**: website for the harpsichordist and clavichordist, with audio previews and a recordings catalogue. Astro, Sanity.
 - **[Nina Przewoźniak](https://nina-przewozniak.com)**: website for the violinist. Next.js, Tailwind CSS.
 - **[Guillermo Brachetta](https://www.brachetta.com/)**: my life as a performer, with a recordings shop. Astro, Stripe.
