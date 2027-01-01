@@ -20,9 +20,9 @@ Usually at a keyboard. I've spent more than thirty years at the harpsichord and 
 
 <!-- BLOG:START -->
 
+- [1305 Books and No Excuses](https://blog.gbrachetta.com/posts/1305-books-and-no-excuses/)
 - [From the Harpsichord to the Terminal: Living in Two Centuries at Once](https://blog.gbrachetta.com/posts/from-the-harpsichord-to-the-terminal/)
 - [Bach and the Limits of Computation](https://blog.gbrachetta.com/posts/bach-and-the-limits-of-computation/)
-- [Why I Built This Blog with Astro, Pages CMS, and Remark42](https://blog.gbrachetta.com/posts/why-i-built-this-blog-with-astro/)
 
 <!-- BLOG:END -->
 
